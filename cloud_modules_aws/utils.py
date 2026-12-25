@@ -27,7 +27,7 @@ logger = logging.getLogger(__name__)
 
 class AWSStorageContainer(BaseUtils):
     """
-    Functions to read config and date from S3 storage
+    Functions to read config and data from S3 storage
     """
 
     def __init__(self):
@@ -110,8 +110,8 @@ class AWSStorageContainer(BaseUtils):
     def read_all_datastream2_fields_metadata(self) -> dict:
         """
         reads all_datastream2_fields.json file,
-        containing all the dataset fields avaiable in datastream,
-        from blob and returns the dict
+        containing all the dataset fields available in datastream,
+        from s3 storage and returns the dict
         """
         return self.read_json_metadata_from_s3(
             self.input_configs["all_datastream2_fields"]
@@ -120,7 +120,7 @@ class AWSStorageContainer(BaseUtils):
     def read_all_custom_functions_metadata(self) -> dict:
         """
         reads all_custom_functions.json file, 
-        containing all the aggregate functions avaiable for datastream fields,
+        containing all the aggregate functions available for datastream fields,
         from s3 storage and returns the dict
         """
         return self.read_json_metadata_from_s3(

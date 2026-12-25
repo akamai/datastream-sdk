@@ -14,7 +14,7 @@
 
 """
 defines all custom functions to aggregate the data
-New custom functions can to be added here
+New custom functions can be added here
 """
 import json
 import logging
@@ -256,7 +256,7 @@ def parse_unique_count_for_column(column_df, column):
 
 def calc_unique_visitor(dfs):
     """
-    returns total number of unique visitor     calculation should be done based on Client IP and UserAgent.
+    returns total number of unique visitors. Calculation should be done based on Client IP and UserAgent.
     :param dfs:
     :return: unique_visitors_value: [(user_agent, client_ip)]
     """

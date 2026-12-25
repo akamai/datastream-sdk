@@ -41,7 +41,7 @@ class ProvisionMetadata:
         """
         sets the following args by reading the provbuffer
         self.fields_to_aggregate containing the dataset fields that are needed to calculate basic aggregations
-        and self.custom_functions containing the enabled list of custom fuctions
+        and self.custom_functions containing the enabled list of custom functions
         """
 
         logger.debug(f"all_custom_functions: {all_custom_functions}")

@@ -99,7 +99,7 @@ class BaseUtils:
     def read_all_datastream2_fields_metadata(self) -> dict:
         """
         reads all_datastream2_fields.json file,
-        containing all the dataset fields avaiable in datastream,
+        containing all the dataset fields available in datastream,
         from local disk and returns the dict
         """
         if "all_datastream2_fields" in self.input_configs:
@@ -113,7 +113,7 @@ class BaseUtils:
     def read_all_custom_functions_metadata(self) -> dict:
         """
         reads all_custom_functions.json file,
-        containing all the aggregate functions avaiable for datastream fields,
+        containing all the aggregate functions available for datastream fields,
         from local disk and returns the dict
         """
         if "all_custom_functions" in self.input_configs:
