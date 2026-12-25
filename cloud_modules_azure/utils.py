@@ -29,7 +29,7 @@ logger = logging.getLogger(__name__)
 
 class AzureStorageContainer(BaseUtils):
     """
-    Functions to read config and date from Azure Blob storage
+    Functions to read config and data from Azure Blob storage
     """
 
     def __init__(self):
@@ -103,7 +103,7 @@ class AzureStorageContainer(BaseUtils):
     def read_all_datastream2_fields_metadata(self) -> dict:
         """
         reads all_datastream2_fields.json file,
-        containing all the dataset fields avaiable in datastream,
+        containing all the dataset fields available in datastream,
         from blob storage and returns the dict
         """
         return self.read_json_metadata_from_blob(
@@ -113,7 +113,7 @@ class AzureStorageContainer(BaseUtils):
     def read_all_custom_functions_metadata(self) -> dict:
         """
         reads all_custom_functions.json file,
-        containing all the aggregate functions avaiable for datastream fields,
+        containing all the aggregate functions available for datastream fields,
         from blob storage and returns the dict
         """
         return self.read_json_metadata_from_blob(
